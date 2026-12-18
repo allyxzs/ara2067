@@ -1,0 +1,11 @@
+{
+  "scenario": "Robot Rights Debate Lab — fictional demo (2026-12-18)",
+  "values": {
+    "sentience_evidence": 1,
+    "autonomy": 3,
+    "social_role": 4,
+    "vulnerability": 2,
+    "human_control": 4,
+    "legal_precedent": 1
+  }
+}
